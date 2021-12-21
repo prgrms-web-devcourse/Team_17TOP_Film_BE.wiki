@@ -11,6 +11,8 @@
 
 ### 🏭 Architecture 🏭
 
+- [멀티모듈](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/Architecture(Multi-module))
+
 ---
 
 ### 🔍 Trouble Shooting 🔍
