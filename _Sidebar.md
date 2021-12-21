@@ -1,5 +1,7 @@
 ### 📨 Film 📨
 
+- [위키 홈](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki)
+
 ---
 
 ### 🔒 Rules 🔒
