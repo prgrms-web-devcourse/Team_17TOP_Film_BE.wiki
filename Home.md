@@ -9,7 +9,7 @@
 [Journie] [이소정](https://github.com/2sjeong918)<br />
 [Hoya] [김정호](https://github.com/palsa131)<br />
 [Genie] [강동진](https://github.com/jinn2u)<br />
-[프런트엔드 레포 링크](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE)
+[프런트엔드 레포 링크](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE)
 
 ## Architecture
 
