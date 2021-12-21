@@ -2,6 +2,8 @@
 
 ## **Multi-module**
 
+![multimodule](https://user-images.githubusercontent.com/52902010/146955947-314a33e4-1a3d-4aff-98f7-262d5d890f2f.png)
+
 - Common
     - 공통 util 및 Exception
     - Modules
@@ -27,7 +29,10 @@
     - Service & Controller
     - Module
         - Restdocs
-- gradle api vs. implementation
+
+---
+
+## gradle api vs. implementation
 
 [(Gradle dependency) api와 implementation 차이](https://jongmin92.github.io/2019/05/09/Gradle/gradle-api-vs-implementation/)
 
