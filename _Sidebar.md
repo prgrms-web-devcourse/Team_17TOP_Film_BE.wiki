@@ -9,11 +9,15 @@
 
 ---
 
-### 🤔 Our Thinking 🤔
+### 🏭 Architecture 🏭
 
 ---
 
 ### 🔍 Trouble Shooting 🔍
+
+---
+
+### 🤔 Our Think 🤔
 
 ---
 
