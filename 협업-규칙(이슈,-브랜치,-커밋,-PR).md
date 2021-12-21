@@ -9,19 +9,19 @@
 - film/#이슈번호
 
 ### [커밋메세지]
-- ✨ feat
-- ✏️ fix (리뷰 후 수정할 경우, 에러가 아닌 수정 할 경우)
-- 🐛 bugfix (버그일 경우)
-- 🔧 config
-- 🚑 hotfix
-- 💄 style
-- 💥 breaking change (충돌 수정시 사용)
-- ♻️ refactor
-- 💡 comment
-- 📝 doc
-- 🚩test
-- 🚚 rename
-- 🔥 remove
+- feat
+- fix (리뷰 후 수정할 경우, 에러가 아닌 수정 할 경우)
+- bugfix (버그일 경우)
+- config
+- hotfix
+- style
+- breaking change (충돌 수정시 사용)
+- refactor
+- comment
+- doc
+- est
+- rename
+- remove
 
 - 커밋 메세지는 간단한 한 문장으로 작성한다.
 - description의 경우 자세하기 작성한다.(선택사항)
@@ -42,5 +42,3 @@
 - 리뷰 시 참고 사항
 - 화면 사진 (있는 경우)
 - 테스트 결과 사진
-    - 예시
-<img src="https://user-images.githubusercontent.com/70435257/144234561-5d82c0ea-35e8-47d4-87e0-85f6777c75ba.png" width="300" height="250"/>
