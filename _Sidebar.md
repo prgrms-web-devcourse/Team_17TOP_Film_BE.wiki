@@ -1,16 +1,16 @@
-### 📨 Film 📨
+# 📨 Film 📨
 
 - [위키 홈](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki)
 
 ---
 
-### 🔒 Rules 🔒
+## 🔒 Rules 🔒
 - [코드 작성 규칙](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/Code-Convention)
 - [Github 협업 규칙 (이슈, 브랜치, 커밋, PR)](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99(%EC%9D%B4%EC%8A%88,-%EB%B8%8C%EB%9E%9C%EC%B9%98,-%EC%BB%A4%EB%B0%8B,-PR))
 
 ---
 
-### 🏭 Architecture 🏭
+## 🏭 Architecture 🏭
 
 - [멀티모듈](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/Multi-module)
 - [Login](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/Login(OAuth-2.0,-Kakao-social-login))
@@ -18,13 +18,14 @@
 
 ---
 
-### 🔍 Trouble Shooting 🔍
+## 🔍 Trouble Shooting 🔍
 
 ---
 
-### 🤔 Our Think 🤔
+## 🤔 Our Think 🤔
 
 ---
 
-### 🤜 Tech Sharing 🤜
+## 🤜 Tech Sharing 🤜
 
+---
