@@ -17,3 +17,4 @@
 ## 🤔 Our Think 🤔
 
 ## 🤜 Tech Sharing 🤜
+- [EC2 기본설정](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/EC2-%EA%B8%B0%EB%B3%B8-%EC%84%B8%ED%8C%85)
