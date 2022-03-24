@@ -1,7 +1,8 @@
 # 1. Certbot 설치
 
 ```bash
-sudo apt install certbot python3-certbot-apache
+sudo apt-get update
+sudo apt-get install certbot python3-certbot-apache net-tools
 ```
 
 # 2. Apache 인증서 적용 전 사전설정
