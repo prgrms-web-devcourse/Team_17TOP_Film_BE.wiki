@@ -70,3 +70,7 @@ Certbot은 플러그인을 통해 SSL 인증서를 얻는 다양한 방법을 �
 ```bash
 sudo certbot --apache
 ```
+
+# *. 참고자료
+
+[https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04)
