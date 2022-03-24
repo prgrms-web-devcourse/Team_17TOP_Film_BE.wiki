@@ -7,8 +7,8 @@ sudo apt-get install certbot python3-certbot-apache net-tools
 
 # 2. Apache 인증서 적용 전 사전설정
 
-[설치 가이드](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04)
-[Ubuntu 20.04에 Apache2 설치 및 실행](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/%EC%9A%B0%EB%B6%84%ED%88%AC-20.04-apache2-%EC%84%A4%EC%B9%98)
+- [설치 가이드](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04)
+- [Ubuntu 20.04에 Apache2 설치 및 실행](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE/wiki/%EC%9A%B0%EB%B6%84%ED%88%AC-20.04-apache2-%EC%84%A4%EC%B9%98)
 
 위 두개글을 참고하여 사전 도메인설정이 되어있어야합니다.
 
