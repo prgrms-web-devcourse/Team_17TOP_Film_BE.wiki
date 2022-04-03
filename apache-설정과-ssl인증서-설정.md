@@ -103,6 +103,8 @@ sudo openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out keystore.p
 
 키를 소스코드 프로젝트의 resources 디렉토리 하위에 저장합니다. (우리 프로젝트는 film-domain 에 저장되어야 합니다.)
 
+![image](https://user-images.githubusercontent.com/52902010/161436994-45cc1487-24c9-4032-90d2-5cd5df58b153.png)
+
 > **키는 절대 git에 업로드하면 안됨!!!!!**
 
 yaml 파일에 아래와 같이 내용을 추가합니다.
@@ -126,3 +128,5 @@ Gradle을 이용해 bootJar를 하여 jar 파일을 제작하고 실행하면 �
 # *. 참고자료
 
 [https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04)
+
+[Spring boot로 ssl 인증받기](https://galid1.tistory.com/612)
