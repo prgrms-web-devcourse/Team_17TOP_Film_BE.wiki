@@ -65,11 +65,63 @@ sudo systemctl restart apache2
 
 # 6. SSL 인증서 받아오기 
 
-Certbot은 플러그인을 통해 SSL 인증서를 얻는 다양한 방법을 제공합니다. Apache 플러그인은 Apache 재구성을 처리하고 필요할 때마다 구성을 다시 로드합니다. 이 플러그인을 사용하려면 다음을 입력하십시오.
+Certbot은 플러그인을 통해 SSL 인증서를 얻는 다양한 방법을 제공합니다. 
+
+Apache 플러그인은 Apache 재구성을 처리하고 필요할 때마다 구성을 다시 로드합니다. 이 플러그인을 사용하려면 다음을 입력하십시오.
 
 ```bash
 sudo certbot --apache
 ```
+
+뭔가 질문이 많이 나오는데 요약하면 다음과 같습니다. ( 변경될 수 있으므로 읽어보고 확인하길 바랍니다.)
+
+1. 이메일을 적어라
+2. 이메일등록 -> 무조건 동의한다고 해야함
+3. 이메일 광고성 수신 -> 거절 가능
+4. 도메인 입력 (이미 설정했다면 내용없이 엔터만 입력해서 두개 다 자동등록 가능)
+5. 리다이렉트 설정 여부 -> 2번 눌러 사용하도록 설정하자! (여기서 에러가 난다면 이미 등록되어있다는 뜻이다. 무시해도된다.)
+
+아래 명령어를 통해 인증서가 언제 활성화 되었는지, 언제 만료되는지 알 수 있다.
+
+```bash
+sudo systemctl status certbot.timer
+```
+
+# 7. openssl을 이용하여 키 생성하고 Spring Boot로 build하기.
+
+## 7.1. 키 생성
+
+키가 생성된 폴더로 이동합니다. ( /etc/letsencrypt/live/film17.ga 위치에 있습니다.)
+
+아래의 명령어를 이용해 keystore.p12 를 생성합니다. 
+
+```bash
+sudo openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out keystore.p12 -name airpageserver -CAfile chain.pem -caname root
+```
+
+## 7.2. 키를 포함하여 build하기
+
+키를 소스코드 프로젝트의 resources 디렉토리 하위에 저장합니다. (우리 프로젝트는 film-domain 에 저장되어야 합니다.)
+
+> **키는 절대 git에 업로드하면 안됨!!!!!**
+
+yaml 파일에 아래와 같이 내용을 추가합니다.
+
+```yaml
+server:
+  port: 8080
+  ssl:
+    key-store: classpath:keystore.p12
+    key-store-type: PKCS12
+    key-store-password:
+    enabled: true
+```
+
+Gradle을 이용해 bootJar를 하여 jar 파일을 제작하고 실행하면 됩니다.
+
+(우리 프로젝트는 film-api 에서 build를 해야하고 결과 파일은 build-libs 에 있습니다. plain 붙어있는거 아님 주의)
+
+
 
 # *. 참고자료
 
